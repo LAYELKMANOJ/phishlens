@@ -1,0 +1,89 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_criterion": "F1-score (tie-break: ROC-AUC)",
+  "dataset_size": 1800,
+  "train_size": 1440,
+  "test_size": 360,
+  "trained_at": "2026-12-03T17:55:58.480027+00:00",
+  "models": [
+    {
+      "name": "Random Forest",
+      "accuracy": 0.9944,
+      "precision": 0.989,
+      "recall": 1.0,
+      "f1_score": 0.9945,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          178,
+          2
+        ],
+        [
+          0,
+          180
+        ]
+      ]
+    },
+    {
+      "name": "Logistic Regression",
+      "accuracy": 0.9972,
+      "precision": 0.9945,
+      "recall": 1.0,
+      "f1_score": 0.9972,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          179,
+          1
+        ],
+        [
+          0,
+          180
+        ]
+      ]
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "suspicious_word_count",
+      "importance": 0.1959
+    },
+    {
+      "feature": "brand_impersonation",
+      "importance": 0.1223
+    },
+    {
+      "feature": "is_url_shortener",
+      "importance": 0.0818
+    },
+    {
+      "feature": "num_subdomains",
+      "importance": 0.0816
+    },
+    {
+      "feature": "path_length",
+      "importance": 0.0699
+    },
+    {
+      "feature": "hostname_length",
+      "importance": 0.0691
+    },
+    {
+      "feature": "num_slashes",
+      "importance": 0.0666
+    },
+    {
+      "feature": "has_ip_address",
+      "importance": 0.0633
+    },
+    {
+      "feature": "hostname_hyphens",
+      "importance": 0.0568
+    },
+    {
+      "feature": "is_https",
+      "importance": 0.0307
+    }
+  ],
+  "disclaimer": "PhishLens ML models act as a probabilistic phishing-risk predictor, not a guaranteed maliciousness detector."
+}
