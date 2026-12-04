@@ -4,7 +4,7 @@ PhishLens is a full-stack cybersecurity application that analyzes suspicious URL
 
 > **Note:** PhishLens is a **phishing-risk predictor**, not a guaranteed detector. A high score or flagged pattern indicates elevated risk and warrants caution, not proof of malicious intent.
 
----
+--- 
 
 ## Tech Stack
 
