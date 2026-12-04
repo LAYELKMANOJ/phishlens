@@ -1,7 +1,7 @@
 # PhishLens – AI-Powered Phishing Detection Platform
 
 PhishLens is a full-stack cybersecurity application that analyzes suspicious URLs and email content using **Scikit-learn Machine Learning** and **rule-based security heuristics**. It computes a calibrated `0–100` risk score, explains why an input appears suspicious, visualizes threat telemetry, persists scan history, and generates downloadable **PDF security reports**.
-
+  ### POV
 > **Note:** PhishLens is a **phishing-risk predictor**, not a guaranteed detector. A high score or flagged pattern indicates elevated risk and warrants caution, not proof of malicious intent.
 
 --- 
